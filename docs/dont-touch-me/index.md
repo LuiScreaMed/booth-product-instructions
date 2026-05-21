@@ -8,6 +8,15 @@ import DocCardList from '@theme/DocCardList';
 
 :::changelog
 
+### v1.3.0
+
+- Added default enabled settings for the main toggle, the "Enable Dodge Expression" toggle, and the "Enable Random Dodge Expression" toggle.
+- Fixed an error where the MA Menu Installer could not be removed in the Modular Avatar workflow during avatar build.
+
+:::
+
+:::changelog
+
 ### v1.2.1
 
 - Fixed an issue where the head bone proxy became too large or too small due to bone scale issues.

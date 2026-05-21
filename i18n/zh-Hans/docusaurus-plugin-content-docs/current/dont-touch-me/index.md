@@ -8,6 +8,15 @@ import DocCardList from '@theme/DocCardList';
 
 :::changelog
 
+### v1.3.0
+
+- 新增了主要开关、启用躲避表情开关、启用随机躲避表情开关的默认启用配置项。
+- 修复了构建模型时在 Modular Avatar 的工作流程中弹出的 MA Menu Installer 无法删除的错误。
+
+:::
+
+:::changelog
+
 ### v1.2.1
 
 - 修复了由于骨骼比例问题导致的头骨代理变得过大/过小的问题。
