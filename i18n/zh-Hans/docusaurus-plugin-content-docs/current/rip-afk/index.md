@@ -8,6 +8,15 @@ import DocCardList from '@theme/DocCardList';
 
 :::changelog
 
+### v2.0.2
+
+- 删除了多余的会导致控制台警告的代码行。
+- 修复了在旧版本中错误将石碑颜色设为白色的问题。
+
+:::
+
+:::changelog
+
 ### v2.0.1
 
 - 修复了一个导致 Avatar 无法编译并上传的问题。

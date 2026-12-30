@@ -8,6 +8,15 @@ import DocCardList from '@theme/DocCardList';
 
 :::changelog
 
+### v2.0.2
+
+- Removed leftover lines causing console warning.
+- Fixed the color of the stone was incorrectly set to white in older versions.
+
+:::
+
+:::changelog
+
 ### v2.0.1
 
 - Fixed an issue that could prevent the Avatar from building and uploading.
